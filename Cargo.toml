@@ -5,7 +5,7 @@ authors = ["Evan Pratten <evan@ewpratten.com>"]
 version = "0.1.0"
 edition = "2024"
 
-# This runs on BGP routers (see states/as54041/bgp), so ewconfig's install.sh must not install it locally
+# This runs on BGP routers (see states/network/bgp), so ewconfig's install.sh must not install it locally
 [package.metadata.ewconfig]
 install = false
 
